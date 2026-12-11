@@ -1,2 +1,5 @@
 img
 dist/
+
+# Nix / direnv
+.direnv/
